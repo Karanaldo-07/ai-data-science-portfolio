@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Card Fraud Detection and Alert Prioritization",
+    "name": "banking-fraud-intelligence",
+    "url": "https://github.com/Karanaldo-07/banking-fraud-intelligence",
+    "ci": "https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52458744703",
+    "sha": "19b07b32ddf5e39ab5771eb1f3f4958c96a39ed7",
+    "qa": 24,
+    "count": 5,
+    "image": "a59c6b3e2f0e1bf331accef86f19044cb94c33f9a15e5ad620e7db10714e2f97"
+  },
+  {
+    "title": "Weekly Product Demand Forecasting and Stock Planning",
+    "name": "supply-chain-demand-intelligence",
+    "url": "https://github.com/Karanaldo-07/supply-chain-demand-intelligence",
+    "ci": "https://github.com/Karanaldo-07/supply-chain-demand-intelligence/actions/runs/52458755547",
+    "sha": "5e266038ad8d2b579ab5ff9da724cf47afaf9c62",
+    "qa": 24,
+    "count": 5,
+    "image": "1a632f534e8ba51b5a63dbe757c7ee320863aaefe8607ed5768339ac20f6f84a"
+  },
+  {
+    "title": "Credit Default Modeling and Probability Calibration",
+    "name": "explainable-credit-risk",
+    "url": "https://github.com/Karanaldo-07/explainable-credit-risk",
+    "ci": "https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52458766800",
+    "sha": "6ce997607389b082aef81244cdf2b9417d8a80fe",
+    "qa": 24,
+    "count": 5,
+    "image": "9186197e4f05b06fb614085286e98454dd4104d6e407cf4678c464e9a7b0fcd0"
+  },
+  {
+    "title": "India Technology Hiring and Salary Coverage",
+    "name": "job-market-intelligence",
+    "url": "https://github.com/Karanaldo-07/job-market-intelligence",
+    "ci": "https://github.com/Karanaldo-07/job-market-intelligence/actions/runs/52458776793",
+    "sha": "3bd9828c2297c5be72932600f98ba32f8c0f6f06",
+    "qa": 24,
+    "count": 5,
+    "image": "2ab5d27a28fc7cf8134f4fc22bbb7a49785af7892df875849e71b915fd61eb11"
+  },
+  {
+    "title": "Campaign Conversion Lift and Experiment Design",
+    "name": "marketing-experiment-intelligence",
+    "url": "https://github.com/Karanaldo-07/marketing-experiment-intelligence",
+    "ci": "https://github.com/Karanaldo-07/marketing-experiment-intelligence/actions/runs/52458787396",
+    "sha": "12ed110013192bad957f814709794af7561fdbaf",
+    "qa": 24,
+    "count": 6,
+    "image": "4ef992f7463f6d9b3eb9af00ebffd91417a157b78c07c36050b1362831282f69"
+  },
+  {
+    "title": "Appointment No-Show Risk and Capacity Planning",
+    "name": "healthcare-appointment-intelligence",
+    "url": "https://github.com/Karanaldo-07/healthcare-appointment-intelligence",
+    "ci": "https://github.com/Karanaldo-07/healthcare-appointment-intelligence/actions/runs/52458796488",
+    "sha": "030a98f70cf67e595ecd20a09534ef051b9fb89c",
+    "qa": 24,
+    "count": 5,
+    "image": "546032b04edddc411aa028addda7a90d5ea52553d6e16d8419aca4001ccdc388"
+  },
+  {
+    "title": "Customer Review Sentiment and Complaint Analysis",
+    "name": "customer-feedback-intelligence",
+    "url": "https://github.com/Karanaldo-07/customer-feedback-intelligence",
+    "ci": "https://github.com/Karanaldo-07/customer-feedback-intelligence/actions/runs/52458806176",
+    "sha": "61c4b2f9604e88bca4567b380e381af92d7d7416",
+    "qa": 24,
+    "count": 5,
+    "image": "107de89dd5d34bdee81104b270d267c79b9131f055b919d8f206eae912f01877"
+  },
+  {
+    "title": "Invoice and Receipt Extraction with OCR Validation",
+    "name": "intelligent-document-processing",
+    "url": "https://github.com/Karanaldo-07/intelligent-document-processing",
+    "ci": "https://github.com/Karanaldo-07/intelligent-document-processing/actions/runs/52458815499",
+    "sha": "0d179577c38e357c28294bed407f42cfbd149f02",
+    "qa": 24,
+    "count": 6,
+    "image": "153df9c2e7a7f89b5c5441881b84387467ea1c2001ec8b16651cd2e18a9a2740"
+  },
+  {
+    "title": "Spreadsheet Analysis with Verified SQL Agents",
+    "name": "multi-agent-data-analyst",
+    "url": "https://github.com/Karanaldo-07/multi-agent-data-analyst",
+    "ci": "https://github.com/Karanaldo-07/multi-agent-data-analyst/actions/runs/52458825447",
+    "sha": "8672295e9aff0552468dac84ee7a81faa4d751e0",
+    "qa": 24,
+    "count": 7,
+    "image": "59fd11f680b23ac085cf066799791b506ad0292ed2a79334f21c3dc96e57fe1f"
+  },
+  {
+    "title": "Personalized Movie Ranking and Recommendation Diversity",
+    "name": "hybrid-recommendation-engine",
+    "url": "https://github.com/Karanaldo-07/hybrid-recommendation-engine",
+    "ci": "https://github.com/Karanaldo-07/hybrid-recommendation-engine/actions/runs/52458834505",
+    "sha": "421383a55a937d810a38047b035e0a7b40d65f0a",
+    "qa": 24,
+    "count": 7,
+    "image": "9807a070d3b1e9117733177036651b93245f0f4735f5490ed7814e5c575fb812"
+  },
+  {
+    "title": "Airport Baggage Flow and Delay Monitoring",
+    "name": "real-time-streaming-analytics",
+    "url": "https://github.com/Karanaldo-07/real-time-streaming-analytics",
+    "ci": "https://github.com/Karanaldo-07/real-time-streaming-analytics/actions/runs/52460181608",
+    "sha": "fe7149b68ee7475f29297c09c8fc3fc87532a9f5",
+    "qa": 20,
+    "count": 5,
+    "image": "25f247363b761beb0dd139afb338cbf3b34fab8a61f14c0d73be2483ab4a51b8"
+  },
+  {
+    "title": "Utility Metering Lakehouse and Tariff History",
+    "name": "enterprise-data-lakehouse",
+    "url": "https://github.com/Karanaldo-07/enterprise-data-lakehouse",
+    "ci": "https://github.com/Karanaldo-07/enterprise-data-lakehouse/actions/runs/52461057875",
+    "sha": "5ab76be59cbaf9679c13f9423378aa8eb9445387",
+    "qa": 20,
+    "count": 5,
+    "image": "708d5f27415d76c56326fd19594b0533561fb48c046d8529306be9c0632bb6e1"
+  },
+  {
+    "title": "Turbofan Remaining Life and Inspection Planning",
+    "name": "industrial-predictive-maintenance",
+    "url": "https://github.com/Karanaldo-07/industrial-predictive-maintenance",
+    "ci": "https://github.com/Karanaldo-07/industrial-predictive-maintenance/actions/runs/52461600694",
+    "sha": "dafe9cdd925c44864f643658ebea842893d7571f",
+    "qa": 20,
+    "count": 5,
+    "image": "de2ee0506dee5e4f6066347c13f1b6573916d775e40b749276e40b24f25d7e68"
+  },
+  {
+    "title": "Bengaluru Metro Demand and Station Access",
+    "name": "urban-mobility-intelligence",
+    "url": "https://github.com/Karanaldo-07/urban-mobility-intelligence",
+    "ci": "https://github.com/Karanaldo-07/urban-mobility-intelligence/actions/runs/52462392101",
+    "sha": "f7ee5bb70125d12521a8f967b3eb71479cf8c0de",
+    "qa": 20,
+    "count": 5,
+    "image": "0541bedcc40530ad36af64870778ce1575b34dbc140e0cdc1ec5976441d2a316"
+  },
+  {
+    "title": "Model Release and Drift Monitoring for Digit Recognition",
+    "name": "mlops-model-monitoring-platform",
+    "url": "https://github.com/Karanaldo-07/mlops-model-monitoring-platform",
+    "ci": "https://github.com/Karanaldo-07/mlops-model-monitoring-platform/actions/runs/52487925843",
+    "sha": "0ab497aab2be69b597bd78343f92a5dc42ddc4e4",
+    "qa": 20,
+    "count": 6,
+    "image": "b6d576b3e42faf25bcd3a7e3a18fc9d5dea23ed0591a832573fef777bc0c78b3"
+  }
+]
