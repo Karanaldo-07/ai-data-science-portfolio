@@ -176,7 +176,7 @@ Estimate aggregate attendance and the size of an optional reminder queue from sc
 
 ![Appointment No-Show Risk and Capacity Planning dashboard](screens/healthcare-appointment-intelligence/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/healthcare-appointment-intelligence) · [030a98f7](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/commit/030a98f70cf67e595ecd20a09534ef051b9fb89c) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/actions/runs/52458796488) · [Résumé](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/healthcare-appointment-intelligence) · [edd176f1](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/commit/edd176f1e7223bccfebf20ef5967415bdb0e31bf) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/actions/runs/52490821467) · [Résumé](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -260,7 +260,7 @@ Which unseen films should a viewer explore first? Compare six ranking strategies
 
 ![Personalized Movie Ranking and Recommendation Diversity dashboard](screens/hybrid-recommendation-engine/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/hybrid-recommendation-engine) · [421383a5](https://github.com/Karanaldo-07/hybrid-recommendation-engine/commit/421383a55a937d810a38047b035e0a7b40d65f0a) · 7 local tests · [CI passed](https://github.com/Karanaldo-07/hybrid-recommendation-engine/actions/runs/52458834505) · [Résumé](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/hybrid-recommendation-engine) · [4076f4a3](https://github.com/Karanaldo-07/hybrid-recommendation-engine/commit/4076f4a362c4d47b1effc583d154cba395fd9eaa) · 7 local tests · [CI passed](https://github.com/Karanaldo-07/hybrid-recommendation-engine/actions/runs/52490887403) · [Résumé](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/LEARNING_GUIDE.md)
 
 </details>
 

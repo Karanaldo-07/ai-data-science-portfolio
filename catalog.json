@@ -53,8 +53,8 @@
     "title": "Appointment No-Show Risk and Capacity Planning",
     "name": "healthcare-appointment-intelligence",
     "url": "https://github.com/Karanaldo-07/healthcare-appointment-intelligence",
-    "ci": "https://github.com/Karanaldo-07/healthcare-appointment-intelligence/actions/runs/52458796488",
-    "sha": "030a98f70cf67e595ecd20a09534ef051b9fb89c",
+    "ci": "https://github.com/Karanaldo-07/healthcare-appointment-intelligence/actions/runs/52490821467",
+    "sha": "edd176f1e7223bccfebf20ef5967415bdb0e31bf",
     "qa": 24,
     "count": 5,
     "image": "546032b04edddc411aa028addda7a90d5ea52553d6e16d8419aca4001ccdc388"
@@ -93,8 +93,8 @@
     "title": "Personalized Movie Ranking and Recommendation Diversity",
     "name": "hybrid-recommendation-engine",
     "url": "https://github.com/Karanaldo-07/hybrid-recommendation-engine",
-    "ci": "https://github.com/Karanaldo-07/hybrid-recommendation-engine/actions/runs/52458834505",
-    "sha": "421383a55a937d810a38047b035e0a7b40d65f0a",
+    "ci": "https://github.com/Karanaldo-07/hybrid-recommendation-engine/actions/runs/52490887403",
+    "sha": "4076f4a362c4d47b1effc583d154cba395fd9eaa",
     "qa": 24,
     "count": 7,
     "image": "9807a070d3b1e9117733177036651b93245f0f4735f5490ed7814e5c575fb812"
