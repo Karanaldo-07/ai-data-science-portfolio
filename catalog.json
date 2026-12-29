@@ -3,8 +3,8 @@
     "title": "Card Fraud Detection and Alert Prioritization",
     "name": "banking-fraud-intelligence",
     "url": "https://github.com/Karanaldo-07/banking-fraud-intelligence",
-    "ci": "https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52458744703",
-    "sha": "19b07b32ddf5e39ab5771eb1f3f4958c96a39ed7",
+    "ci": "https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52489856070",
+    "sha": "029c50b1d9d9ce7c8e3ee941df1d80ad923cfbd3",
     "qa": 24,
     "count": 5,
     "image": "a59c6b3e2f0e1bf331accef86f19044cb94c33f9a15e5ad620e7db10714e2f97"
@@ -23,8 +23,8 @@
     "title": "Credit Default Modeling and Probability Calibration",
     "name": "explainable-credit-risk",
     "url": "https://github.com/Karanaldo-07/explainable-credit-risk",
-    "ci": "https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52458766800",
-    "sha": "6ce997607389b082aef81244cdf2b9417d8a80fe",
+    "ci": "https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52489866822",
+    "sha": "e37a7ad882f35d8714dec8fda789cd0fae67f0eb",
     "qa": 24,
     "count": 5,
     "image": "9186197e4f05b06fb614085286e98454dd4104d6e407cf4678c464e9a7b0fcd0"

@@ -71,7 +71,7 @@ A review team has limited capacity. This prototype ranks anonymized transactions
 
 ![Card Fraud Detection and Alert Prioritization dashboard](screens/banking-fraud-intelligence/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/banking-fraud-intelligence) · [19b07b32](https://github.com/Karanaldo-07/banking-fraud-intelligence/commit/19b07b32ddf5e39ab5771eb1f3f4958c96a39ed7) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52458744703) · [Résumé](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/banking-fraud-intelligence) · [029c50b1](https://github.com/Karanaldo-07/banking-fraud-intelligence/commit/029c50b1d9d9ce7c8e3ee941df1d80ad923cfbd3) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52489856070) · [Résumé](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -113,7 +113,7 @@ A research dashboard checks whether estimated next-month default probabilities m
 
 ![Credit Default Modeling and Probability Calibration dashboard](screens/explainable-credit-risk/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/explainable-credit-risk) · [6ce99760](https://github.com/Karanaldo-07/explainable-credit-risk/commit/6ce997607389b082aef81244cdf2b9417d8a80fe) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52458766800) · [Résumé](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/explainable-credit-risk) · [e37a7ad8](https://github.com/Karanaldo-07/explainable-credit-risk/commit/e37a7ad882f35d8714dec8fda789cd0fae67f0eb) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52489866822) · [Résumé](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/LEARNING_GUIDE.md)
 
 </details>
 

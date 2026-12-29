@@ -6,9 +6,9 @@ This audit covers the exact 15 revisions below. Each repository was public and h
 
 | Project | Revision | Local | Hosted | Interpretation |
 |---|---|---:|---|---|
-| 1. [Fraud](https://github.com/Karanaldo-07/banking-fraud-intelligence) | [19b07b32](https://github.com/Karanaldo-07/banking-fraud-intelligence/commit/19b07b32ddf5e39ab5771eb1f3f4958c96a39ed7) | 5 | [CI passed](https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52458744703) | Rare-event queue. Two days of anonymized transactions limit generalization. |
+| 1. [Fraud](https://github.com/Karanaldo-07/banking-fraud-intelligence) | [029c50b1](https://github.com/Karanaldo-07/banking-fraud-intelligence/commit/029c50b1d9d9ce7c8e3ee941df1d80ad923cfbd3) | 5 | [CI passed](https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52489856070) | Rare-event queue. Two days of anonymized transactions limit generalization. |
 | 2. [Demand](https://github.com/Karanaldo-07/supply-chain-demand-intelligence) | [5e266038](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/commit/5e266038ad8d2b579ab5ff9da724cf47afaf9c62) | 5 | [CI passed](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/actions/runs/52458755547) | Weekly forecasts. Smoothing had lower holdout MAE than the selected trees. |
-| 3. [Credit](https://github.com/Karanaldo-07/explainable-credit-risk) | [6ce99760](https://github.com/Karanaldo-07/explainable-credit-risk/commit/6ce997607389b082aef81244cdf2b9417d8a80fe) | 5 | [CI passed](https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52458766800) | Calibration analysis. Historical cohort only. No credit approval use. |
+| 3. [Credit](https://github.com/Karanaldo-07/explainable-credit-risk) | [e37a7ad8](https://github.com/Karanaldo-07/explainable-credit-risk/commit/e37a7ad882f35d8714dec8fda789cd0fae67f0eb) | 5 | [CI passed](https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52489866822) | Calibration analysis. Historical cohort only. No credit approval use. |
 | 4. [Hiring](https://github.com/Karanaldo-07/job-market-intelligence) | [3bd9828c](https://github.com/Karanaldo-07/job-market-intelligence/commit/3bd9828c2297c5be72932600f98ba32f8c0f6f06) | 5 | [CI passed](https://github.com/Karanaldo-07/job-market-intelligence/actions/runs/52458776793) | Power BI Desktop checks and DuckDB totals. Regional salary coverage is selective. |
 | 5. [Experiments](https://github.com/Karanaldo-07/marketing-experiment-intelligence) | [12ed1100](https://github.com/Karanaldo-07/marketing-experiment-intelligence/commit/12ed110013192bad957f814709794af7561fdbaf) | 6 | [CI passed](https://github.com/Karanaldo-07/marketing-experiment-intelligence/actions/runs/52458787396) | Benchmark inference. Sampled campaign data cannot establish original financial impact. |
 | 6. [Appointments](https://github.com/Karanaldo-07/healthcare-appointment-intelligence) | [030a98f7](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/commit/030a98f70cf67e595ecd20a09534ef051b9fb89c) | 5 | [CI passed](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/actions/runs/52458796488) | Attendance risk only. No clinical validation. The full-day view is retrospective. |
@@ -24,13 +24,24 @@ This audit covers the exact 15 revisions below. Each repository was public and h
 
 ## Verification boundaries
 
-- The ten earlier updates changed Markdown and repository descriptions. Verified the revised heads and reran 56 local tests from Git archives using available fitted models and encoders. The earlier full training experiments were not repeated in this pass.
+- The ten earlier updates changed Markdown and repository descriptions. Verified the revised heads and reran 56 local tests from Git archives using available fitted models and encoders. The subsequent container follow-up repeated full training for fraud and credit.
 - Batch 3 adds 26 passing local tests. Browser workflows were exercised at desktop width with narrow-width layout checks. CI is project-specific. Offline suites can skip training-dependent cases. Tests requiring fitted artifacts ran locally. Some suites emit an HTTP test-client deprecation warning.
-- Docker builds for appointments and recommendations passed offline container tests, including write permissions. Their online training startup remains unverified. For the older fraud and credit projects, use the tested Python workflow. Static review identified a likely write error when a non-root process overwrites the root-owned report.json. Before relying on those optional containers, arrange writable ownership for that file and test a full startup. Those Dockerfiles were outside the earlier documentation revision.
+- Docker builds for appointments and recommendations passed offline container tests, including write permissions. Their online training startup remains unverified.
 - The newer streaming and MLOps workflows ran live disposable containers. No commercial service was deployed. The Power BI report in Hiring was refreshed during Batch 1. The later utility model definition was checked against DuckDB column names. It was not refreshed in Power BI. Fabric deployment remains untested.
 - Reviewed imports against package lists and runtime prerequisites. PySpark is installed by the streaming image, MLflow by the MLOps environment and Tesseract is a system prerequisite. DuckDB Spatial needs an initial extension download. Direct dependencies are pinned. Full transitive lockfiles and future network availability are outside the verification scope.
 - Checked tracked files for common credential patterns, large artifacts and cache names. No matching credentials were found. This is a pattern-based check, not a security certification. Keep local caches and uploaded inputs private.
 - Checked relative Markdown paths, guide availability, source attribution and external references. Of 25 distinct external targets outside this account, 24 returned HTTP 200. The MovieLens article DOI redirected to ACM, which denied the automated request. Crossref confirmed the title and DOI. No broken internal document links were found.
+
+## Docker follow-up for fraud and credit
+
+Both images now keep the application code root-owned. The service runs as `analyst` (UID 1000) with write access to the cache and report under `/app`. The Linux jobs checked that the cache and report started empty, verified the application code was read-only to the service, and ran the default startup command. Each container downloaded and checksum-verified its dataset, trained a fresh model, wrote the report and model as `analyst`, and started FastAPI.
+
+| Container evidence | Dataset checks | HTTP checks | In-container suite |
+|---|---|---|---|
+| [Fraud](https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52489856070/job/162384992117) | 284,807 transactions and reconciled splits | Single and batch scoring, average precision 0.677 on the generated report | 5 passed |
+| [Credit](https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52489866822/job/162385028301) | 30,000 accounts and 6,000 holdout records | Single prediction with six feature effects, report ROC AUC 0.790 | 5 passed |
+
+Both HTTP checks fetched the dashboard, Plotly JavaScript and report, and confirmed invalid inputs returned 422. The container runs repeat tests already included in the 82-test portfolio total. Each emitted a TestClient deprecation warning. Cold startup requires network access.
 
 ## Distinct scope
 
