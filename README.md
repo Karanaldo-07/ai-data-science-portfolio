@@ -71,7 +71,7 @@ A review team has limited capacity. This prototype ranks anonymized transactions
 
 ![Card Fraud Detection and Alert Prioritization dashboard](screens/banking-fraud-intelligence/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/banking-fraud-intelligence) · [029c50b1](https://github.com/Karanaldo-07/banking-fraud-intelligence/commit/029c50b1d9d9ce7c8e3ee941df1d80ad923cfbd3) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52489856070) · [Résumé](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/banking-fraud-intelligence) · [1c762f43](https://github.com/Karanaldo-07/banking-fraud-intelligence/commit/1c762f4388e5c02de19d630779c171137c7da8b0) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/banking-fraud-intelligence/actions/runs/52492156826) · [Résumé](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/banking-fraud-intelligence/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -92,7 +92,7 @@ A buyer needs next-week orders by product, with a way to stress demand and servi
 
 ![Weekly Product Demand Forecasting and Stock Planning dashboard](screens/supply-chain-demand-intelligence/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/supply-chain-demand-intelligence) · [5e266038](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/commit/5e266038ad8d2b579ab5ff9da724cf47afaf9c62) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/actions/runs/52458755547) · [Résumé](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/supply-chain-demand-intelligence) · [506729d8](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/commit/506729d8edd4e8f862124a5ef0ab77722660b112) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/actions/runs/52492238099) · [Résumé](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/supply-chain-demand-intelligence/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -113,7 +113,7 @@ A research dashboard checks whether estimated next-month default probabilities m
 
 ![Credit Default Modeling and Probability Calibration dashboard](screens/explainable-credit-risk/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/explainable-credit-risk) · [e37a7ad8](https://github.com/Karanaldo-07/explainable-credit-risk/commit/e37a7ad882f35d8714dec8fda789cd0fae67f0eb) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52489866822) · [Résumé](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/explainable-credit-risk) · [0c65e094](https://github.com/Karanaldo-07/explainable-credit-risk/commit/0c65e094a31330e8cc39f0f227f79d4fe7c281d3) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/explainable-credit-risk/actions/runs/52492171269) · [Résumé](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/explainable-credit-risk/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -134,7 +134,7 @@ Compare historical hiring signals across Indian technology hubs. Separate what e
 
 ![India Technology Hiring and Salary Coverage dashboard](screens/job-market-intelligence/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/job-market-intelligence) · [3bd9828c](https://github.com/Karanaldo-07/job-market-intelligence/commit/3bd9828c2297c5be72932600f98ba32f8c0f6f06) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/job-market-intelligence/actions/runs/52458776793) · [Résumé](https://github.com/Karanaldo-07/job-market-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/job-market-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/job-market-intelligence/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/job-market-intelligence) · [132e8433](https://github.com/Karanaldo-07/job-market-intelligence/commit/132e8433bcdb35e21554ea009633461c8038f633) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/job-market-intelligence/actions/runs/52492254812) · [Résumé](https://github.com/Karanaldo-07/job-market-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/job-market-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/job-market-intelligence/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -155,7 +155,7 @@ A marketing team needs to know whether a measured conversion difference is preci
 
 ![Campaign Conversion Lift and Experiment Design dashboard](screens/marketing-experiment-intelligence/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/marketing-experiment-intelligence) · [12ed1100](https://github.com/Karanaldo-07/marketing-experiment-intelligence/commit/12ed110013192bad957f814709794af7561fdbaf) · 6 local tests · [CI passed](https://github.com/Karanaldo-07/marketing-experiment-intelligence/actions/runs/52458787396) · [Résumé](https://github.com/Karanaldo-07/marketing-experiment-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/marketing-experiment-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/marketing-experiment-intelligence/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/marketing-experiment-intelligence) · [dce66aeb](https://github.com/Karanaldo-07/marketing-experiment-intelligence/commit/dce66aebd251293c62f10977e0f2350fcca6c9eb) · 6 local tests · [CI passed](https://github.com/Karanaldo-07/marketing-experiment-intelligence/actions/runs/52492271220) · [Résumé](https://github.com/Karanaldo-07/marketing-experiment-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/marketing-experiment-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/marketing-experiment-intelligence/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -176,7 +176,7 @@ Estimate aggregate attendance and the size of an optional reminder queue from sc
 
 ![Appointment No-Show Risk and Capacity Planning dashboard](screens/healthcare-appointment-intelligence/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/healthcare-appointment-intelligence) · [edd176f1](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/commit/edd176f1e7223bccfebf20ef5967415bdb0e31bf) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/actions/runs/52490821467) · [Résumé](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/healthcare-appointment-intelligence) · [f8bb3b75](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/commit/f8bb3b752a727e16e3bb873d9a2062d774b62f4e) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/actions/runs/52492182370) · [Résumé](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/healthcare-appointment-intelligence/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -197,7 +197,7 @@ Identify recurring product complaints, search for similar comments and compare t
 
 ![Customer Review Sentiment and Complaint Analysis dashboard](screens/customer-feedback-intelligence/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/customer-feedback-intelligence) · [61c4b2f9](https://github.com/Karanaldo-07/customer-feedback-intelligence/commit/61c4b2f9604e88bca4567b380e381af92d7d7416) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/customer-feedback-intelligence/actions/runs/52458806176) · [Résumé](https://github.com/Karanaldo-07/customer-feedback-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/customer-feedback-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/customer-feedback-intelligence/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/customer-feedback-intelligence) · [2ffdb782](https://github.com/Karanaldo-07/customer-feedback-intelligence/commit/2ffdb782338cd58bbc9000e86c406d9b996aa2c9) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/customer-feedback-intelligence/actions/runs/52492284857) · [Résumé](https://github.com/Karanaldo-07/customer-feedback-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/customer-feedback-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/customer-feedback-intelligence/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -218,7 +218,7 @@ Turn one-page scans into checkable fields, item rows and machine-readable export
 
 ![Invoice and Receipt Extraction with OCR Validation dashboard](screens/intelligent-document-processing/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/intelligent-document-processing) · [0d179577](https://github.com/Karanaldo-07/intelligent-document-processing/commit/0d179577c38e357c28294bed407f42cfbd149f02) · 6 local tests · [CI passed](https://github.com/Karanaldo-07/intelligent-document-processing/actions/runs/52458815499) · [Résumé](https://github.com/Karanaldo-07/intelligent-document-processing/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/intelligent-document-processing/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/intelligent-document-processing/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/intelligent-document-processing) · [7ec89156](https://github.com/Karanaldo-07/intelligent-document-processing/commit/7ec89156069e7b64a19353bb4216549e357007f4) · 6 local tests · [CI passed](https://github.com/Karanaldo-07/intelligent-document-processing/actions/runs/52492300176) · [Résumé](https://github.com/Karanaldo-07/intelligent-document-processing/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/intelligent-document-processing/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/intelligent-document-processing/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -239,7 +239,7 @@ Ask a constrained question about a spreadsheet and inspect the calculation, grou
 
 ![Spreadsheet Analysis with Verified SQL Agents dashboard](screens/multi-agent-data-analyst/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/multi-agent-data-analyst) · [8672295e](https://github.com/Karanaldo-07/multi-agent-data-analyst/commit/8672295e9aff0552468dac84ee7a81faa4d751e0) · 7 local tests · [CI passed](https://github.com/Karanaldo-07/multi-agent-data-analyst/actions/runs/52458825447) · [Résumé](https://github.com/Karanaldo-07/multi-agent-data-analyst/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/multi-agent-data-analyst/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/multi-agent-data-analyst/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/multi-agent-data-analyst) · [f0c1f472](https://github.com/Karanaldo-07/multi-agent-data-analyst/commit/f0c1f4720822ac4756284e0ce2d394e5a6502d75) · 7 local tests · [CI passed](https://github.com/Karanaldo-07/multi-agent-data-analyst/actions/runs/52492313033) · [Résumé](https://github.com/Karanaldo-07/multi-agent-data-analyst/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/multi-agent-data-analyst/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/multi-agent-data-analyst/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -260,7 +260,7 @@ Which unseen films should a viewer explore first? Compare six ranking strategies
 
 ![Personalized Movie Ranking and Recommendation Diversity dashboard](screens/hybrid-recommendation-engine/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/hybrid-recommendation-engine) · [4076f4a3](https://github.com/Karanaldo-07/hybrid-recommendation-engine/commit/4076f4a362c4d47b1effc583d154cba395fd9eaa) · 7 local tests · [CI passed](https://github.com/Karanaldo-07/hybrid-recommendation-engine/actions/runs/52490887403) · [Résumé](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/hybrid-recommendation-engine) · [eec54634](https://github.com/Karanaldo-07/hybrid-recommendation-engine/commit/eec54634b613a1998e7545d19b36e538f4655cd0) · 7 local tests · [CI passed](https://github.com/Karanaldo-07/hybrid-recommendation-engine/actions/runs/52492197857) · [Résumé](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/hybrid-recommendation-engine/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -281,7 +281,7 @@ A baggage team needs to locate slow conveyors without counting scanner retries a
 
 ![Airport Baggage Flow and Delay Monitoring dashboard](screens/real-time-streaming-analytics/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/real-time-streaming-analytics) · [fe7149b6](https://github.com/Karanaldo-07/real-time-streaming-analytics/commit/fe7149b68ee7475f29297c09c8fc3fc87532a9f5) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/real-time-streaming-analytics/actions/runs/52460181608) · [Résumé](https://github.com/Karanaldo-07/real-time-streaming-analytics/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/real-time-streaming-analytics/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/real-time-streaming-analytics/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/real-time-streaming-analytics) · [24ed3d62](https://github.com/Karanaldo-07/real-time-streaming-analytics/commit/24ed3d62e754c29a72a0c6c1b648a0138fd08ef6) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/real-time-streaming-analytics/actions/runs/52492209937) · [Résumé](https://github.com/Karanaldo-07/real-time-streaming-analytics/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/real-time-streaming-analytics/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/real-time-streaming-analytics/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -302,7 +302,7 @@ A utility analyst must explain why charges changed when meters were corrected af
 
 ![Utility Metering Lakehouse and Tariff History dashboard](screens/enterprise-data-lakehouse/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/enterprise-data-lakehouse) · [5ab76be5](https://github.com/Karanaldo-07/enterprise-data-lakehouse/commit/5ab76be59cbaf9679c13f9423378aa8eb9445387) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/enterprise-data-lakehouse/actions/runs/52461057875) · [Résumé](https://github.com/Karanaldo-07/enterprise-data-lakehouse/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/enterprise-data-lakehouse/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/enterprise-data-lakehouse/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/enterprise-data-lakehouse) · [37927777](https://github.com/Karanaldo-07/enterprise-data-lakehouse/commit/3792777721756e2a362bd775aef514bf11f4634d) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/enterprise-data-lakehouse/actions/runs/52492327495) · [Résumé](https://github.com/Karanaldo-07/enterprise-data-lakehouse/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/enterprise-data-lakehouse/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/enterprise-data-lakehouse/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -323,7 +323,7 @@ Which simulated engines would enter an inspection queue first, and how often doe
 
 ![Turbofan Remaining Life and Inspection Planning dashboard](screens/industrial-predictive-maintenance/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/industrial-predictive-maintenance) · [dafe9cdd](https://github.com/Karanaldo-07/industrial-predictive-maintenance/commit/dafe9cdd925c44864f643658ebea842893d7571f) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/industrial-predictive-maintenance/actions/runs/52461600694) · [Résumé](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/industrial-predictive-maintenance) · [971885ae](https://github.com/Karanaldo-07/industrial-predictive-maintenance/commit/971885ae99281f57b7c32e34fab0b00411d98058) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/industrial-predictive-maintenance/actions/runs/52492438210) · [Résumé](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -344,7 +344,7 @@ Which stations concentrate departures, where are the busiest directional pairs a
 
 ![Bengaluru Metro Demand and Station Access dashboard](screens/urban-mobility-intelligence/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/urban-mobility-intelligence) · [f7ee5bb7](https://github.com/Karanaldo-07/urban-mobility-intelligence/commit/f7ee5bb70125d12521a8f967b3eb71479cf8c0de) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/urban-mobility-intelligence/actions/runs/52462392101) · [Résumé](https://github.com/Karanaldo-07/urban-mobility-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/urban-mobility-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/urban-mobility-intelligence/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/urban-mobility-intelligence) · [f8e42db7](https://github.com/Karanaldo-07/urban-mobility-intelligence/commit/f8e42db7c40a4ef8a54ef874decfa303a57d0ba3) · 5 local tests · [CI passed](https://github.com/Karanaldo-07/urban-mobility-intelligence/actions/runs/52492450646) · [Résumé](https://github.com/Karanaldo-07/urban-mobility-intelligence/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/urban-mobility-intelligence/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/urban-mobility-intelligence/blob/main/LEARNING_GUIDE.md)
 
 </details>
 
@@ -365,7 +365,7 @@ When scanner contrast changes, can an operator detect degraded digit classificat
 
 ![Model Release and Drift Monitoring for Digit Recognition dashboard](screens/mlops-model-monitoring-platform/dashboard.png)
 
-[Open repository](https://github.com/Karanaldo-07/mlops-model-monitoring-platform) · [0ab497aa](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/commit/0ab497aab2be69b597bd78343f92a5dc42ddc4e4) · 6 local tests · [CI passed](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/actions/runs/52487925843) · [Résumé](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/blob/main/LEARNING_GUIDE.md)
+[Open repository](https://github.com/Karanaldo-07/mlops-model-monitoring-platform) · [314611d7](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/commit/314611d7526107bc3eed1ac6b99095f005bf5df9) · 6 local tests · [CI passed](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/actions/runs/52492223604) · [Résumé](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/blob/main/RESUME_GUIDE.md) · [Interview](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/blob/main/INTERVIEW_GUIDE.md) · [Learning](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/blob/main/LEARNING_GUIDE.md)
 
 </details>
 

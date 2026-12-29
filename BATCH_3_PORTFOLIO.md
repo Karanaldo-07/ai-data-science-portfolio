@@ -18,7 +18,7 @@ A baggage team needs to locate slow conveyors without counting scanner retries a
 
 All 90 dwell times above 150 seconds occurred on Transfer. The local in-memory ledger processed 64,664 input records/s with a 0.730 ms median batch of up to 60 records in one run. Timings cover apply and commit only. The distributed path logs processing time separately.
 
-**Verification** — 5 passed, 1 warning in 0.58s · [fe7149b6](https://github.com/Karanaldo-07/real-time-streaming-analytics/commit/fe7149b68ee7475f29297c09c8fc3fc87532a9f5) · [CI passed](https://github.com/Karanaldo-07/real-time-streaming-analytics/actions/runs/52460181608) · [Screenshot](https://github.com/Karanaldo-07/real-time-streaming-analytics/blob/main/dashboard.png)
+**Verification** — 5 passed with warnings treated as errors · [24ed3d62](https://github.com/Karanaldo-07/real-time-streaming-analytics/commit/24ed3d62e754c29a72a0c6c1b648a0138fd08ef6) · [CI passed](https://github.com/Karanaldo-07/real-time-streaming-analytics/actions/runs/52492209937) · [Screenshot](https://github.com/Karanaldo-07/real-time-streaming-analytics/blob/main/dashboard.png)
 
 Compose verified Kafka, Spark windows, PostgreSQL, dead letters, replay and dashboard. Input is simulated.
 
@@ -46,7 +46,7 @@ A utility analyst must explain why charges changed when meters were corrected af
 
 The second load contained 400 new readings and five day-five corrections. One corrected East reading is 21 kWh at eight cents, giving 168 cents even though the new tariff is twelve cents. Daily aggregates reconcile to the fact table. All three dbt quality queries returned no failures.
 
-**Verification** — 5 passed, 1 warning in 1.35s · [5ab76be5](https://github.com/Karanaldo-07/enterprise-data-lakehouse/commit/5ab76be59cbaf9679c13f9423378aa8eb9445387) · [CI passed](https://github.com/Karanaldo-07/enterprise-data-lakehouse/actions/runs/52461057875) · [Screenshot](https://github.com/Karanaldo-07/enterprise-data-lakehouse/blob/main/dashboard.png)
+**Verification** — 5 passed with warnings treated as errors · [37927777](https://github.com/Karanaldo-07/enterprise-data-lakehouse/commit/3792777721756e2a362bd775aef514bf11f4634d) · [CI passed](https://github.com/Karanaldo-07/enterprise-data-lakehouse/actions/runs/52492327495) · [Screenshot](https://github.com/Karanaldo-07/enterprise-data-lakehouse/blob/main/dashboard.png)
 
 dbt rebuilt five models with three data tests per batch. Fabric is a migration plan only.
 
@@ -74,7 +74,7 @@ Which simulated engines would enter an inspection queue first, and how often doe
 
 At the official endpoints 18 of 19 flags were correct. Seven of 25 engines with at most 30 cycles left were missed. Engine 45 had the largest absolute error at approximately 58.08 cycles, with 55.92 predicted and 114 observed. A second build reproduced the same report.
 
-**Verification** — 5 passed, 1 warning in 5.52s · [dafe9cdd](https://github.com/Karanaldo-07/industrial-predictive-maintenance/commit/dafe9cdd925c44864f643658ebea842893d7571f) · [CI passed](https://github.com/Karanaldo-07/industrial-predictive-maintenance/actions/runs/52461600694) · [Screenshot](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/dashboard.png)
+**Verification** — 5 passed with warnings treated as errors · [971885ae](https://github.com/Karanaldo-07/industrial-predictive-maintenance/commit/971885ae99281f57b7c32e34fab0b00411d98058) · [CI passed](https://github.com/Karanaldo-07/industrial-predictive-maintenance/actions/runs/52492438210) · [Screenshot](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/dashboard.png)
 
 100 separate simulated test engines. The warning rule missed seven short-life cases.
 
@@ -102,7 +102,7 @@ Which stations concentrate departures, where are the busiest directional pairs a
 
 Majestic had the most recorded origins. Benniganahalli to Majestic was the largest distinct directional pair at 44,477 journeys. Review evening access at the largest origins, then collect platform and street counts before changing capacity. A second build reproduced the same report.
 
-**Verification** — 5 passed, 1 warning in 6.35s · [f7ee5bb7](https://github.com/Karanaldo-07/urban-mobility-intelligence/commit/f7ee5bb70125d12521a8f967b3eb71479cf8c0de) · [CI passed](https://github.com/Karanaldo-07/urban-mobility-intelligence/actions/runs/52462392101) · [Screenshot](https://github.com/Karanaldo-07/urban-mobility-intelligence/blob/main/dashboard.png)
+**Verification** — 5 passed with warnings treated as errors · [f8e42db7](https://github.com/Karanaldo-07/urban-mobility-intelligence/commit/f8e42db7c40a4ef8a54ef874decfa303a57d0ba3) · [CI passed](https://github.com/Karanaldo-07/urban-mobility-intelligence/actions/runs/52492450646) · [Screenshot](https://github.com/Karanaldo-07/urban-mobility-intelligence/blob/main/dashboard.png)
 
 18 observation days. Geography comes from a later snapshot. No live service inference.
 
@@ -130,7 +130,7 @@ When scanner contrast changes, can an operator detect degraded digit classificat
 
 Brightness stayed shifted even when accuracy recovered. The pipeline leaves the input warning visible without triggering another release. A fresh run matched all non-timing results. Latency includes alias resolution and batch scoring, excluding HTTP transport, database logging and feedback.
 
-**Verification** — 6 passed, 1 warning in 7.53s · [0ab497aa](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/commit/0ab497aab2be69b597bd78343f92a5dc42ddc4e4) · [CI passed](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/actions/runs/52487925843) · [Screenshot](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/blob/main/dashboard.png)
+**Verification** — 6 passed with warnings treated as errors · [314611d7](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/commit/314611d7526107bc3eed1ac6b99095f005bf5df9) · [CI passed](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/actions/runs/52492223604) · [Screenshot](https://github.com/Karanaldo-07/mlops-model-monitoring-platform/blob/main/dashboard.png)
 
 Two model releases in MLflow. The artificial shift is known. Staging is disposable.
 
