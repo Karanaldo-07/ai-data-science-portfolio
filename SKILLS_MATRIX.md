@@ -38,4 +38,4 @@ The project links point to code and evaluation evidence. The list distinguishes 
 - Microsoft Fabric is a migration design only. The [local lakehouse](https://github.com/Karanaldo-07/enterprise-data-lakehouse/blob/main/FABRIC.md) includes SQL, Dataflow guidance and an import-model definition. No deployed Fabric components are counted. Its DAX and model refresh remain untested in Desktop.
 - LangChain is excluded from the verified skills. LangGraph orchestration is demonstrated separately.
 - For direct generative experience, consult the older [VeriRAG implementation](https://github.com/Karanaldo-07/evaluated-rag-assistant/blob/main/backend/app/services/rag_engine.py). The 15 new projects do not claim a generative LLM deployment.
-- Local checks include trained-model and encoder paths that hosted offline tests can skip. See [the verification report](PORTFOLIO_AUDIT.md).
+- Local and hosted suites exercise fitted models and MiniLM inference. All 82 tests passed in both environments. See [the verification report](PORTFOLIO_AUDIT.md).

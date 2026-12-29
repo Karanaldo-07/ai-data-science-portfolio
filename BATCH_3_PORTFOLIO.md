@@ -74,7 +74,7 @@ Which simulated engines would enter an inspection queue first, and how often doe
 
 At the official endpoints 18 of 19 flags were correct. Seven of 25 engines with at most 30 cycles left were missed. Engine 45 had the largest absolute error at approximately 58.08 cycles, with 55.92 predicted and 114 observed. A second build reproduced the same report.
 
-**Verification** — 5 passed with warnings treated as errors · [971885ae](https://github.com/Karanaldo-07/industrial-predictive-maintenance/commit/971885ae99281f57b7c32e34fab0b00411d98058) · [CI passed](https://github.com/Karanaldo-07/industrial-predictive-maintenance/actions/runs/52492438210) · [Screenshot](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/dashboard.png)
+**Verification** — 5 passed with warnings treated as errors · [6e4d5565](https://github.com/Karanaldo-07/industrial-predictive-maintenance/commit/6e4d5565faa6babf6888fdb91a94772130054863) · [CI passed](https://github.com/Karanaldo-07/industrial-predictive-maintenance/actions/runs/52493633948) · [Screenshot](https://github.com/Karanaldo-07/industrial-predictive-maintenance/blob/main/dashboard.png)
 
 100 separate simulated test engines. The warning rule missed seven short-life cases.
 
